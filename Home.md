@@ -8,3 +8,8 @@ Install :
 4. Lalu “php artisan migrate” untuk buat db nya
 5. Lalu “php artisan db:seed” 
 6. Untuk jalankan nya “php artisan serve”
+
+Untuk Login sebagai admin :
+
+email = admin@gmail.com
+pass = password
